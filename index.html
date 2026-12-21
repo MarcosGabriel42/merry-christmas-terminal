@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050806">
+  <title>Merry Christmas.exe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <main class="monitor">
+    <header class="topbar">
+      <span class="led"></span>
+      <span>CHRISTMAS SYSTEM // TERMINAL v1.990</span>
+      <span class="topbar-right">[ ONLINE ]</span>
+    </header>
+
+    <section class="terminal" aria-live="polite">
+      <div class="boot-label">MICROSOFT(R) CHRISTMAS DOS</div>
+      <div class="boot-line">Copyright (C) 1990-2026 North Pole Computing.</div>
+      <div class="boot-line">All rights reserved.</div>
+      <div class="boot-gap"></div>
+
+      <section id="welcome" class="welcome">
+        <p class="prompt-line"><span class="path">C:\CHRISTMAS&gt;</span> INITIALIZE_GREETING</p>
+        <p class="question">PLEASE ENTER YOUR NAME:</p>
+        <form id="name-form" autocomplete="off">
+          <label class="input-line">
+            <span class="path">C:\USER&gt;</span>
+            <input id="name-input" type="text" maxlength="22" placeholder="your_name" aria-label="Your name" required>
+            <span class="cursor"></span>
+          </label>
+          <p class="hint">PRESS [ ENTER ] TO CONTINUE_</p>
+        </form>
+      </section>
+
+      <section id="loading" class="loading hidden">
+        <p class="prompt-line"><span class="path">C:\CHRISTMAS&gt;</span> RUN christmas.exe</p>
+        <div id="loading-log" class="loading-log"></div>
+        <div class="progress"><span id="progress-bar"></span></div>
+        <p id="loading-status" class="loading-status">ESTABLISHING NORTH POLE CONNECTION...</p>
+      </section>
+
+      <section id="reveal" class="reveal hidden">
+        <p class="prompt-line"><span class="path">C:\CHRISTMAS&gt;</span> ACCESS GRANTED</p>
+        <div class="tree-wrap">
+  <pre class="tree" aria-label="Symmetrical Christmas tree">
+               <span class="star">★</span>
+               <span class="green">▲</span>
+              <span class="green">/█\</span>
+             <span class="green">/<i class="red">●</i>██\</span>
+            <span class="green">/█<i class="gold">◆</i>███\</span>
+           <span class="green">/<i class="blue">●</i>██████\</span>
+          <span class="green">/█<i class="red">●</i>███<i class="pink">●</i>███\</span>
+         <span class="green">/███<i class="gold">◆</i>███████\</span>
+        <span class="green">/█<i class="pink">●</i>██████<i class="blue">●</i>████\</span>
+       <span class="green">/████<i class="red">●</i>██████████\</span>
+      <span class="green">/██<i class="gold">◆</i>██████<i class="pink">●</i>███████\</span>
+     <span class="green">/█████<i class="blue">●</i>█████████████\</span>
+    <span class="green">/███████<i class="red">●</i>████<i class="gold">◆</i>████████\</span>
+   <span class="green">/███<i class="pink">●</i>███████████<i class="blue">●</i>███████\</span>
+  <span class="green">/█████████<i class="gold">◆</i>█████████<i class="red">●</i>█████\</span>
+ <span class="green">/██████<i class="pink">●</i>█████████████<i class="blue">●</i>██████\</span>
+<span class="green">/█████████████<i class="red">●</i>███████████████\</span>
+              <span class="trunk">███</span>
+              <span class="trunk">███</span>
+  </pre>
+  <div class="presents" aria-hidden="true">
+    <span class="gift gift-red">▰</span>
+    <span class="gift gift-gold">▰</span>
+    <span class="gift gift-blue">▰</span>
+    <span class="gift gift-pink">▰</span>
+  </div>
+</div>
+        </div>
+        <h1 id="greeting">MERRY CHRISTMAS!</h1>
+        <p class="sub-greeting">MAY YOUR DAYS BE FILLED WITH LIGHT, JOY &amp; MAGIC.</p>
+        <p class="footer-prompt">C:\CHRISTMAS&gt; <span class="blink">_</span></p>
+        <button id="restart" type="button">[ RESTART SYSTEM ]</button>
+      </section>
+    </section>
+
+    <footer class="bottombar">
+      <span>CPU: 486DX</span><span>MEM: 640K</span><span>MODE: FESTIVE</span>
+    </footer>
+  </main>
+  <audio id="christmas-music" preload="auto">
+  <source src="NOKIA3310ringtoneMerryXmas.mp3" type="audio/mpeg">
+</audio>
+  <script src="script.js"></script>
+</body>
+</html>
